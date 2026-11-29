@@ -1,6 +1,6 @@
 {
   "schemaVersion": "marketing-buddy-v2-public",
-  "generatedAt": "2026-11-08",
+  "generatedAt": "2026-11-29",
   "project": {
     "name": "Marketing Buddy",
     "scope": "C级 Sedan",
@@ -22,12 +22,14 @@
         },
         "importantCompetitorAction": {
           "status": "confirmed",
-          "value": "Kia K3 Sedan 2027 在 2026 年 10 月提供最高 36 个月免息并延后至 12 月开始还款；活动不含 L MT 版本，有效期至 10 月 31 日。",
-          "verifiedAt": "2026-10-24T00:00:00+08:00",
+          "value": "Kia 墨西哥 11 月 K3 Sedán/Hatchback 2027 提供最高 36 期免息、0% 贷款开办费并延至 2027 年 1 月还款（CAT 平均 12.0%，11 月 1—30 日）；MG 墨西哥 MG5 MCE 2027 以 284,000 MXN 起特别价配合 0% 开户费与 12.09% 固定年利率，活动同日到期。",
+          "verifiedAt": "2026-11-29T19:14:00+08:00",
           "sourceIds": [
-            "mx-kia-k3-promo-oct"
+            "mx-kia-k3-promo-oct",
+            "mx-mg5-promo-nov-2026",
+            "mx-mg5-promo-nov-2026-legal"
           ],
-          "conclusion": "K3用超长免息抢占价格敏感用户，金融竞争升温。"
+          "conclusion": "两家均把 11 月成本压到 11 月 30 日截止，12 月档未公布，月初价格窗口存在重置风险。"
         },
         "entrySummary": {
           "status": "confirmed",
@@ -85,12 +87,15 @@
         },
         "importantCompetitorAction": {
           "status": "confirmed",
-          "value": "Toyota Yaris Sedan 2026 的官方金融页面列示入门版月供 988 SAR，期限最长 60 个月，并提供前 4 期代付、零首付及零管理费（均受条款限制）。",
-          "verifiedAt": "2026-10-24T12:00:00+08:00",
+          "value": "MG 沙特官网 MG5 起售价降至 48,000 SAR（此前记录 54,450 SAR），并推出 2026 款年终方案：0% 首付金融选项、6 年/20 万公里质保与 6 年道路救援，适用“部分 2026 款”，未列明具体车型；Toyota Yaris Sedan 2026 月供自 1,226 SAR 起。",
+          "verifiedAt": "2026-11-29T19:15:00+08:00",
           "sourceIds": [
+            "sa-mg5-model",
+            "sa-mg5-model-en",
+            "sa-mg-offers-yearend-2026",
             "sa-toyota-yaris-finance"
           ],
-          "conclusion": "Yaris以低月供和代付方案降低购车门槛。"
+          "conclusion": "MG5 用降价加零首付争夺入门轿车，Yaris 以低月供应对，价格带整体下移。"
         },
         "entrySummary": {
           "status": "confirmed",
@@ -159,55 +164,22 @@
         "verifiedAt": "2026-11-08T19:26:00+08:00"
       },
       {
-        "id": "mg-ae-iem-50000-fleet-mix-2026-10",
-        "marketCode": "AE",
-        "brand": "MG",
-        "model": "MG5",
-        "category": "竞品重大动作",
-        "title": "IEM披露MG阿联酋累计交付50,000辆及车队客户占比",
-        "summary": "行业媒体援引经销商IEM数据称，自2021年起累计MG销量中约55%为零售、45%为车队和机构客户；2025年交付13,265辆。该事件为品牌/渠道层面，不是MG5车型销量。",
-        "date": "2026-10-21",
-        "validTo": null,
-        "importance": 3,
-        "status": "confirmed",
-        "sourceIds": [
-          "ae-mg-fleet-mix"
-        ],
-        "verifiedAt": "2026-10-24T16:00:00+08:00"
-      },
-      {
-        "id": "mg-mx-aftersales-2026-10",
-        "marketCode": "MX",
-        "brand": "MG",
-        "model": "MG5",
-        "category": "竞品重大动作",
-        "title": "MG 强调售后网络与零部件供应能力",
-        "summary": "MG 官方称其在墨西哥拥有超过 108 家授权经销商，圣路易斯波托西零部件中心可在三个工作日内向经销商交付，并继续以 Lucky Seven 作为售后保障。",
-        "date": "2026-10-20",
-        "validTo": null,
-        "importance": 3,
-        "status": "confirmed",
-        "sourceIds": [
-          "mx-mg-network-news"
-        ],
-        "verifiedAt": "2026-10-24T00:00:00+08:00"
-      },
-      {
-        "id": "cobalt-kz-promo-2026-10",
+        "id": "kz-black-chery-fest-2026-11",
         "marketCode": "KZ",
-        "brand": "Chevrolet",
-        "model": "Cobalt",
+        "brand": "Chery",
+        "model": "Arrizo 6",
         "category": "竞品重大动作",
-        "title": "Cobalt 授权经销商价格降至 5,990,000 KZT 起",
-        "summary": "Terra Motors 发布 Cobalt 限量价格活动，页面未披露结束日期。",
-        "date": "2026-10-17",
+        "title": "Chery 哈萨克推出 Black Chery Fest，Arrizo 6 未列入活动车型",
+        "summary": "Chery Kazakhstan 11 月 11 日启动 Black Chery Fest：参与车型价格自 5,990,000 KZT 起、最高优惠 1,000,000 KZT，参与名单为 Tiggo 2 Pro / Tiggo 4 / Tiggo 7 / C8 / Tiggo 9 / Arrizo 8，不含 Arrizo 6。Arrizo 6 官方 5% 首付活动已标注结束，当前无在售官方金融方案。",
+        "date": "2026-11-11",
         "validTo": null,
         "importance": 3,
         "status": "confirmed",
         "sourceIds": [
-          "kz-chevrolet-cobalt-promo-oct-2026"
+          "kz-chery-promo-222",
+          "kz-chery-promo-218"
         ],
-        "verifiedAt": "2026-10-24T23:00:00+08:00"
+        "verifiedAt": "2026-11-29T19:16:00+08:00"
       }
     ]
   },
@@ -1021,18 +993,55 @@
               "MX-S05"
             ]
           }
+        },
+        {
+          "id": "mg5-mx-v2-price-6",
+          "price": {
+            "status": "confirmed",
+            "amount": 284000,
+            "currency": "MXN",
+            "priceType": "brand_website_promotional_price",
+            "variantId": "EXCITE MT – precio especial",
+            "observedAt": "2026-11-29",
+            "verifiedAt": "2026-11-29T19:10:00+08:00",
+            "sourceIds": [
+              "MX-S05",
+              "mx-mg5-promo-nov-2026-legal"
+            ],
+            "condition": "MG 墨西哥 MG5 车型页该版本「Precio especial desde 284,000」；官方条款写明 Excite MT 特别价含 60,000 MXN（含 IVA）贴补、直接抵扣发票金额，活动至 2026-11-30。不含税费与上牌等落地费用，需 35% 起首付并通过信贷审批。"
+          }
+        },
+        {
+          "id": "mg5-mx-v2-price-7",
+          "price": {
+            "status": "confirmed",
+            "amount": 318000,
+            "currency": "MXN",
+            "priceType": "brand_website_promotional_price",
+            "variantId": "EXCITE CVT – precio especial",
+            "observedAt": "2026-11-29",
+            "verifiedAt": "2026-11-29T19:10:00+08:00",
+            "sourceIds": [
+              "MX-S05"
+            ],
+            "condition": "MG 墨西哥 MG5 车型页该版本「Precio especial desde 318,000」（对应指导价 378,000）；页面未单独披露该版本贴补构成与金融条件，活动期以页脚 11 月档为准，不含税费与上牌等落地费用。"
+          }
         }
       ],
       "financeOffers": [
         {
-          "id": "mg5-finance-current",
-          "status": "unconfirmed",
-          "title": "当前金融细则待核实",
-          "conditions": "官网车型页展示特别价格，但当前可复现的月供、期限、利率和活动有效期未完整确认。",
+          "id": "mg5-mx-special-price-finance-nov-2026",
+          "status": "confirmed",
+          "title": "MG5 MCE 2027 Excite MT：特别价 284,000 MXN + 0% 开户费 + 2027 年 1 月起还款",
+          "provider": "MG Motor México / Autoexpress Inbursa, S.A. de C.V. SOFOM E.R. (Grupo Financiero Inbursa)",
+          "conditions": "适用 MG5 MCE 2027（1.5L COM EXCITE MT）。特别价 284,000 MXN 含 60,000 MXN（含 IVA）贴补，直接抵扣发票金额；贷款开办费 0%、12–60 期可选、年固定利率（不含 IVA）12.09%（60 期）、最低首付 35%，选择「Compra ahora y empieza a pagar en ENERO 2027」则首期还款自 2027 年 1 月开始；CAT 平均 26.8%（不含 IVA，60 期，2026-11-12 测算，平均融资额 184,600 MXN、保险均价 19,562.41 MXN）；另一版方案为订金 60,900 MXN 起、月供 5,399 MXN 起、CAT 平均 24.8%。受信贷审批与经销商条款限制。官方条款仅写「Vig: 11-2026 / Vigencia hasta el 30 de noviembre 2026」，未公布起算日，故 validFrom 按 11 月档首日记录。",
+          "validFrom": "2026-11-01",
+          "validTo": "2026-11-30",
+          "verifiedAt": "2026-11-29T19:11:00+08:00",
           "sourceIds": [
-            "mx-mg5-page"
-          ],
-          "verifiedAt": "2026-10-24T00:00:00+08:00"
+            "mx-mg5-promo-nov-2026",
+            "mx-mg5-promo-nov-2026-legal"
+          ]
         }
       ],
       "aftersales": [
@@ -1690,18 +1699,7 @@
           }
         }
       ],
-      "financeOffers": [
-        {
-          "id": "arrizo6-kz-downpayment-5pct",
-          "status": "unconfirmed",
-          "title": "Arrizo 6 首付 5% 起",
-          "conditions": "Chery 官方活动页仍列出该方案，但未披露利率、期限、金融机构与结束日期；当前有效性和完整成本待确认。",
-          "sourceIds": [
-            "kz-chery-arrizo6-finance"
-          ],
-          "verifiedAt": "2026-10-24T23:00:00+08:00"
-        }
-      ],
+      "financeOffers": [],
       "aftersales": [
         {
           "id": "arrizo6-kz-warranty",
@@ -1910,14 +1908,16 @@
           "id": "sa-mg5-price-base",
           "price": {
             "status": "confirmed",
+            "amount": 48000,
             "currency": "SAR",
-            "amount": 54450,
             "priceType": "manufacturer_msrp",
-            "condition": "MG Saudi 官方起售价。",
+            "condition": "MG 沙特官网车型页起售价「من 48,000 ريال / FROM SAR 48,000」，页面标注 Available；未标注对应年款、具体配置版本，也未说明含税口径，仅作官方起售价记录，不可与含税成交价直接比较。",
             "variantId": "mg5-sa-current-base",
-            "verifiedAt": "2026-10-24T12:00:00+08:00",
+            "observedAt": "2026-11-29",
+            "verifiedAt": "2026-11-29T19:12:00+08:00",
             "sourceIds": [
-              "sa-mg5-model"
+              "sa-mg5-model",
+              "sa-mg5-model-en"
             ]
           }
         },
@@ -2122,7 +2122,7 @@
             "status": "confirmed",
             "value": 0,
             "unit": "%",
-            "verifiedAt": "2026-11-08T19:21:00+08:00",
+            "verifiedAt": "2026-11-29T19:13:00+08:00",
             "sourceIds": [
               "sa-toyota-yaris-finance"
             ]
@@ -2130,21 +2130,21 @@
           "monthlyPayment": {
             "status": "confirmed",
             "currency": "SAR",
-            "amount": 1249,
+            "amount": 1226,
             "priceType": "other",
             "condition": "Y 2026 1.3 CVT 起始月供，60 期",
             "variantId": "yaris-sa-y-2026",
-            "verifiedAt": "2026-11-08T19:21:00+08:00",
+            "verifiedAt": "2026-11-29T19:13:00+08:00",
             "sourceIds": [
               "sa-toyota-yaris-finance"
             ]
           },
           "termMonths": 60,
-          "conditions": "页面展示 Y 2026 1.3 CVT 月供自 1,249 SAR 起（另有 Y LIMITED 1,300、Y PLUS 1,347 SAR），60 期、前 4 期由金融公司代付、零管理费、无需首付、无需担保人，均受条款与审批限制。页面仍未公布活动起止日期、APR、尾款与保险成本，故维持待核实。",
+          "conditions": "页面展示 Yaris SD 2026 月供自 1,226 SAR 起（Y LIMITED 1,276、Y PLUS 1,322 SAR），60 期、前 4 期由金融公司代付、零管理费、无需首付、无需担保人，均受条款与审批限制。页面仍未公布活动起止日期、APR、尾款与保险成本，故维持待核实。",
           "sourceIds": [
             "sa-toyota-yaris-finance"
           ],
-          "verifiedAt": "2026-11-08T19:21:00+08:00"
+          "verifiedAt": "2026-11-29T19:13:00+08:00"
         }
       ],
       "aftersales": [
@@ -5033,12 +5033,78 @@
       "marketCode": "MX",
       "accessedAt": "2026-10-28T00:40:00+08:00",
       "language": "es-MX"
+    },
+    {
+      "id": "mx-mg5-promo-nov-2026",
+      "url": "https://www.mgmotor.com.mx/promociones/mg5-precio-especial-noviembre-2026",
+      "title": "MG5: Precio especial desde $284,000 + 0% de comisión por apertura",
+      "publisher": "MG Motor México",
+      "sourceType": "official_promotion",
+      "marketCode": "MX",
+      "accessedAt": "2026-11-29T19:10:00+08:00",
+      "language": "es",
+      "notes": "11 月档 MG5 特别价活动页，含适用版本、CAT 26.8% 与 Vig: 11-2026。"
+    },
+    {
+      "id": "mx-mg5-promo-nov-2026-legal",
+      "url": "https://cdn.mgmotor.com.mx/storage/legales/promociones/legales-website-11-2026_2.pdf",
+      "title": "Legales promociones website 11-2026",
+      "publisher": "MG Motor México",
+      "sourceType": "official_pdf",
+      "marketCode": "MX",
+      "accessedAt": "2026-11-29T19:10:00+08:00",
+      "language": "es",
+      "notes": "官方促销法律条款 PDF，第 1—2 页为 MG5 MCE 2027 Excite MT 特别价与首付/月供方案，含贴补金额、利率、期限与 CAT。"
+    },
+    {
+      "id": "kz-chery-promo-218",
+      "url": "https://chery.kz/ru/promo/218/",
+      "title": "ARRIZO 6 с первоначальным взносом от 5%",
+      "publisher": "Chery Kazakhstan",
+      "sourceType": "official_promotion",
+      "marketCode": "KZ",
+      "accessedAt": "2026-11-29T19:10:00+08:00",
+      "language": "ru",
+      "notes": "页面现标注「Акция завершена」（活动已结束）。"
+    },
+    {
+      "id": "kz-chery-promo-222",
+      "url": "https://chery.kz/ru/promo/222/",
+      "title": "Black Chery Fest",
+      "publisher": "Chery Kazakhstan",
+      "sourceType": "official_promotion",
+      "marketCode": "KZ",
+      "accessedAt": "2026-11-29T19:10:00+08:00",
+      "language": "ru",
+      "notes": "11 月 11 日年度活动页，参与车型与价格区间、最高优惠金额。"
+    },
+    {
+      "id": "sa-mg5-model-en",
+      "url": "https://www.mg-sa.com/models/mg-5/",
+      "title": "MG 5 — MG Saudi Arabia (English)",
+      "publisher": "MG Saudi Arabia",
+      "sourceType": "local_model_page",
+      "marketCode": "SA",
+      "accessedAt": "2026-11-29T19:10:00+08:00",
+      "language": "en",
+      "notes": "英文版车型页，用于交叉核对起售价「FROM SAR 48,000」。"
+    },
+    {
+      "id": "sa-mg-offers-yearend-2026",
+      "url": "https://www.mg-sa.com/ar/offers/new-cars/offer-2026",
+      "title": "عروض نهاية العام على موديلات 2026",
+      "publisher": "MG Saudi Arabia",
+      "sourceType": "official_promotion",
+      "marketCode": "SA",
+      "accessedAt": "2026-11-29T19:10:00+08:00",
+      "language": "ar",
+      "notes": "2026 款年终方案页：0% 首付金融选项、6 年/200,000 公里质保、6 年道路救援；条款写明适用“部分 2026 款”，未列具体车型与起止日期。"
     }
   ],
   "lastUpdate": {
-    "runId": "2026-11-08-weekly-mw7q1qli",
-    "asOf": "2026-11-08",
-    "windowStart": "2026-11-01",
-    "windowEnd": "2026-11-08"
+    "runId": "2026-11-29-weekly-mx1qa48h",
+    "asOf": "2026-11-29",
+    "windowStart": "2026-11-09",
+    "windowEnd": "2026-11-29"
   }
 }

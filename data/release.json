@@ -1,13 +1,13 @@
 {
   "schemaVersion": "marketing-buddy-weekly-release-v1",
   "run": {
-    "id": "2026-11-08-weekly-mw7q1qli",
-    "asOf": "2026-11-08",
-    "windowStart": "2026-11-01",
-    "windowEnd": "2026-11-08"
+    "id": "2026-11-29-weekly-mx1qa48h",
+    "asOf": "2026-11-29",
+    "windowStart": "2026-11-09",
+    "windowEnd": "2026-11-29"
   },
-  "baseDataHash": "e64a382f72e0d5d4e7b202bfc768609e58a9e14ec8a000416bf9c78bcdaa873a",
-  "dataHash": "9a5f108ffa6315d2a75bbf6bb295295199f03fa5b80350cfff9f8fab733e912a",
+  "baseDataHash": "9a5f108ffa6315d2a75bbf6bb295295199f03fa5b80350cfff9f8fab733e912a",
+  "dataHash": "e0443f6495266ff530341ce274f213a625322d2b7851f55a2c35d8128f2bc94a",
   "review": {
     "completed": true,
     "conflictsSeparated": true,
@@ -15,68 +15,15 @@
   },
   "changes": [
     {
-      "changeId": "ch-k3-mx-msi-nov-2026",
+      "changeId": "ch-mg5-mx-prices-excite-special",
       "entity": "vehicle",
-      "id": "kia-k3-mx",
-      "field": "financeOffers",
-      "beforeHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reason": "Kia 墨西哥 11 月 1 日起重启 K3 金融方案：最高 36 期免息、0% 开户费并延至 2027 年 1 月还款，10 月档已结束。",
-      "evidenceIds": [
-        "ev-k3-msi-nov-2026"
-      ],
-      "review": {
-        "verdict": "supported",
-        "scopeMatches": true,
-        "current": true,
-        "conflictsResolved": true
-      },
-      "afterHash": "75fb9936d7b3a1f59b2ed238071164c0a6073dac62ac0be48a33959924a7b6c2"
-    },
-    {
-      "changeId": "ch-versa-mx-credinissan-renew",
-      "entity": "vehicle",
-      "id": "nissan-versa-mx",
-      "field": "financeOffers",
-      "beforeHash": "1f308834ce1ba33969879758ca04d457f31ef4960e26c55c01d0bb1e7bce771a",
-      "reason": "CrediNissan 特别价续期至 11 月 3 日–30 日，六个版本特别价金额不变。",
-      "evidenceIds": [
-        "ev-versa-credinissan-nov-2026"
-      ],
-      "review": {
-        "verdict": "supported",
-        "scopeMatches": true,
-        "current": true,
-        "conflictsResolved": true
-      },
-      "afterHash": "571f1cae16582f320ec6183e2dce2801b8744af33d4862f7000e7ed3f8268685"
-    },
-    {
-      "changeId": "ch-versa-mx-event-renew",
-      "entity": "vehicle",
-      "id": "nissan-versa-mx",
-      "field": "recentEvents",
-      "beforeHash": "1f7c99c0df933bc7f8c9dec71725db917c9b9868dee38b815d8d65c0ca4954f4",
-      "reason": "Versa 特别价活动由 11 月 2 日结束改为 11 月 30 日结束，条款主体不变。",
-      "evidenceIds": [
-        "ev-versa-credinissan-nov-2026"
-      ],
-      "review": {
-        "verdict": "supported",
-        "scopeMatches": true,
-        "current": true,
-        "conflictsResolved": true
-      },
-      "afterHash": "c9aba977740530c0161e6847917531e7db4acc7a93e8d26d7df07bfef6236443"
-    },
-    {
-      "changeId": "ch-mg5-ae-from-price",
-      "entity": "vehicle",
-      "id": "mg5-ae",
+      "id": "mg5-mx",
       "field": "prices",
-      "beforeHash": "f561057a9d853d4625e6ee3d090463a7e59de77675dd650696f1c8dd7a2b2d5c",
-      "reason": "MG 阿联酋官网 MG5 起售价由 56,000 AED 改为 51,126 AED。",
+      "beforeHash": "c35f702ea6cf9e0a2172c03957c9f93604204a458606cc32d53edeb2d3f5c6db",
+      "reason": "官网 MG5 页面逐版本核对，补充此前缺失的 Excite MT 284,000 与 Excite CVT 318,000 两条特别价记录。",
       "evidenceIds": [
-        "ev-mg5-ae-from-price"
+        "ev-mg5mx-variant-special-prices",
+        "ev-mg5mx-legal-terms"
       ],
       "review": {
         "verdict": "supported",
@@ -84,17 +31,74 @@
         "current": true,
         "conflictsResolved": true
       },
-      "afterHash": "c63be310b86439390cd8f0e07df010f96e7d14c3214c338ad88817db73483da2"
+      "afterHash": "5e73c7cbb030c4f48e56a54f6cd58d2f6f3bdb5cf2f5fbb2ce664a4aadd9fe98"
     },
     {
-      "changeId": "ch-sa-yaris-monthly",
+      "changeId": "ch-mg5-mx-finance-nov-2026",
+      "entity": "vehicle",
+      "id": "mg5-mx",
+      "field": "financeOffers",
+      "beforeHash": "a7698663c6b769f9f74c0abb9aa2e0ac5086159c8a1aaed8ddfe3bc1bc7106fe",
+      "reason": "官方 11 月促销法律条款公布 MG5 Excite MT 完整条件（0% 开户费、12.09%、35% 首付、12–60 期、CAT 26.8%），替换原先“细则待核实”的空记录。",
+      "evidenceIds": [
+        "ev-mg5mx-promo-page",
+        "ev-mg5mx-legal-terms"
+      ],
+      "review": {
+        "verdict": "supported",
+        "scopeMatches": true,
+        "current": true,
+        "conflictsResolved": true
+      },
+      "afterHash": "42ff009c1afe8941aaca66c6a6fb714517a7eb3ac8c81f113995e14d0dccd14a"
+    },
+    {
+      "changeId": "ch-arrizo6-kz-finance-ended",
+      "entity": "vehicle",
+      "id": "chery-arrizo-6-kz",
+      "field": "financeOffers",
+      "beforeHash": "7e0661a9e40f10b5b465605d568cc2aa229d92907c618aac76f7270b2b874950",
+      "reason": "Arrizo 6 官方 5% 首付活动页已标注「Акция завершена」，11 月 Black Chery Fest 亦未列入 Arrizo 6，撤下已结束方案。",
+      "evidenceIds": [
+        "ev-arrizo6-promo-ended",
+        "ev-kz-black-chery-fest"
+      ],
+      "review": {
+        "verdict": "supported",
+        "scopeMatches": true,
+        "current": true,
+        "conflictsResolved": true
+      },
+      "afterHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "changeId": "ch-mg5-sa-price-48000",
+      "entity": "vehicle",
+      "id": "mg5-sa",
+      "field": "prices",
+      "beforeHash": "3c22ad1d77a4188b3b4b2b3c09087e3eb28583bed8ce3a7a4339507cea408009",
+      "reason": "MG 沙特官网 MG5 起售价由 54,450 SAR 下调至 48,000 SAR（阿/英双语页面一致）。",
+      "evidenceIds": [
+        "ev-mg5sa-price-ar",
+        "ev-mg5sa-price-en"
+      ],
+      "review": {
+        "verdict": "supported",
+        "scopeMatches": true,
+        "current": true,
+        "conflictsResolved": true
+      },
+      "afterHash": "fec39263be6e721bf4e9440016e1f3826380113c08095c3996b8ec48deb42dae"
+    },
+    {
+      "changeId": "ch-yaris-sa-monthly-1226",
       "entity": "vehicle",
       "id": "toyota-yaris-sa",
       "field": "financeOffers",
-      "beforeHash": "40abfb1f754b69c75ed92049ffdc427a83159493aca151dca4c946ea3235139f",
-      "reason": "Yaris 2026 入门版官网月供由 1,187 SAR 起改为 1,249 SAR 起，并补充三版本月供与 60 期条件。",
+      "beforeHash": "e6072d6da98e1062000ba80bd3724af39a5c0db120396d0d24d677f5a6b1c1f9",
+      "reason": "ALJ 金融页面 Yaris 2026 三版本月供同步下调，Y 由 1,249 降至 1,226 SAR。",
       "evidenceIds": [
-        "ev-sa-yaris-alj-nov-2026"
+        "ev-yaris-sa-monthly"
       ],
       "review": {
         "verdict": "supported",
@@ -102,17 +106,58 @@
         "current": true,
         "conflictsResolved": true
       },
-      "afterHash": "e6072d6da98e1062000ba80bd3724af39a5c0db120396d0d24d677f5a6b1c1f9"
+      "afterHash": "31fd7231ad2ae2b70ae539f02f3182d08a042f648927a2a2bb3a3a688c156f4c"
     },
     {
-      "changeId": "ch-signals-k3-nov",
+      "changeId": "ch-card-mx-competitor-nov",
+      "entity": "countryCard",
+      "id": "MX",
+      "field": "importantCompetitorAction",
+      "beforeHash": "11c0f46299b43fa73345b5d8808dca8a8b11f784fdc068c7e878f9f59e87ffe2",
+      "reason": "原卡片仍写 10 月方案、有效期至 10 月 31 日，已与实际在售的 11 月 K3 与 MG5 方案不符。",
+      "evidenceIds": [
+        "ev-kia-k3-nov-vigencia",
+        "ev-mg5mx-promo-page",
+        "ev-mg5mx-legal-terms"
+      ],
+      "review": {
+        "verdict": "supported",
+        "scopeMatches": true,
+        "current": true,
+        "conflictsResolved": true
+      },
+      "afterHash": "af2f06d7904df9fbdd9b6ac6a37c5ad894435786b8e4405fa28d5d5a60d82408"
+    },
+    {
+      "changeId": "ch-card-sa-competitor-yearend",
+      "entity": "countryCard",
+      "id": "SA",
+      "field": "importantCompetitorAction",
+      "beforeHash": "3cd9bc104cef935a4f7625bd089019d5425ad6471940f48651e485ad58c12741",
+      "reason": "MG5 起售价下调并出现 2026 款年终零首付方案；原卡片引用的 Yaris 月供 988 SAR 已过期，改为当前 1,226 SAR。",
+      "evidenceIds": [
+        "ev-mg5sa-price-ar",
+        "ev-mg-sa-yearend-offer",
+        "ev-yaris-sa-monthly"
+      ],
+      "review": {
+        "verdict": "supported",
+        "scopeMatches": true,
+        "current": true,
+        "conflictsResolved": true
+      },
+      "afterHash": "d3ee06dc3dec542ddc089542ac559933e6cbcf999dd0d555d9fee19330baaa09"
+    },
+    {
+      "changeId": "ch-signals-refresh-2026-11-29",
       "entity": "overview",
       "id": "global",
       "field": "highValueSignals",
-      "beforeHash": "4e4d199cdffa43f6cdcb63123ca2a1954aa3d7bf94b1acbb2cd01b8825ff7138",
-      "reason": "新增 Kia 墨西哥 11 月 K3 免息方案为首页高价值信号，保留仍有效的 3 条。",
+      "beforeHash": "719be81a3a4d24c17d44551a25435d60d06ec78dc16f3508bd57a06da5ab8a8e",
+      "reason": "移除超过 30 天窗口的 3 条旧信号，加入 11 月 11 日 Chery 哈萨克 Black Chery Fest。",
       "evidenceIds": [
-        "ev-k3-msi-nov-2026"
+        "ev-kz-black-chery-fest",
+        "ev-arrizo6-promo-ended"
       ],
       "review": {
         "verdict": "supported",
@@ -120,70 +165,157 @@
         "current": true,
         "conflictsResolved": true
       },
-      "afterHash": "719be81a3a4d24c17d44551a25435d60d06ec78dc16f3508bd57a06da5ab8a8e"
+      "afterHash": "827723bcab9b865f2dd7f3ab3be4a7d8dc8ccc9b7e2d48fa50417e573729c3bf"
     }
   ],
   "evidence": [
     {
-      "id": "ev-k3-msi-nov-2026",
-      "sourceId": "mx-kia-k3-promo-oct",
-      "url": "https://www.kia.com/mx/shopping-tools/promociones-new/promocion-k3-sedan-hatchback-msi.html",
+      "id": "ev-mg5mx-variant-special-prices",
+      "sourceId": "MX-S05",
+      "url": "https://www.mgmotor.com.mx/vehiculos/mg5nuevo",
       "kind": "direct_page",
-      "checkedAt": "2026-11-08T19:26:00+08:00",
-      "locator": "促销页标题「Kia K3 2027 | Meses」正文与脚注 (1)：适用车型、方案内容、CAT 与有效期",
+      "checkedAt": "2026-11-29T19:05:00+08:00",
+      "locator": "MG5 车型页「Versiones」四张版本卡的指导价与「Precio especial desde」行",
       "scope": {
         "marketCode": "MX",
-        "vehicleId": "kia-k3-mx",
+        "vehicleId": "mg5-mx",
         "modelYear": "2027",
-        "variant": "K3 Sedán 2027（L TM 除外）/ K3 Hatchback 2027",
-        "priceBasis": "金融方案条款，非终端成交价"
+        "variant": "STYLE MT / EXCITE MT / EXCITE CVT / ELEGANCE CVT",
+        "priceBasis": "官网促销价（Precio especial），非含税费落地价"
       },
-      "excerptHash": "84e2b5ed44e0a798f7a3e466d44a019fcedeb876614fa32c2aca98b0db272bd8"
+      "excerptHash": "2f6f863cc6c6d159510648f04926c2038c77c74955b115c39a0575256c0ef598"
     },
     {
-      "id": "ev-versa-credinissan-nov-2026",
-      "sourceId": "mx-nissan-versa-page",
-      "url": "https://www.nissan.com.mx/vehiculos/todos/versa.html",
-      "kind": "direct_page",
-      "checkedAt": "2026-11-08T19:12:00+08:00",
-      "locator": "「Precios Especiales con CrediNissan」价格表下方脚注 *（有效期与适用条件）",
+      "id": "ev-mg5mx-legal-terms",
+      "sourceId": "mx-mg5-promo-nov-2026-legal",
+      "url": "https://cdn.mgmotor.com.mx/storage/legales/promociones/legales-website-11-2026_2.pdf",
+      "kind": "direct_pdf",
+      "checkedAt": "2026-11-29T19:07:00+08:00",
+      "locator": "PDF 第 1 页 MG5 MCE 2027 (1.5L EXCITE MT) 条款段与 CAT 说明段；第 2 页首付/月供方案段",
       "scope": {
         "marketCode": "MX",
-        "vehicleId": "nissan-versa-mx",
-        "modelYear": "2026",
-        "priceBasis": "CrediNissan 传统信贷特别价"
+        "vehicleId": "mg5-mx",
+        "modelYear": "2027",
+        "variant": "MG5 MCE 2027 1.5L COM EXCITE MT",
+        "priceBasis": "官方促销法律条款"
       },
-      "excerptHash": "87d477f0b96890c207224baecda4cdf8cd8162651f289dd3bf5423a01785d089"
+      "excerptHash": "8672c36de0a9163c3881674460cde92319f0b1dd735fef19ceb05bc8415d2c3c"
     },
     {
-      "id": "ev-mg5-ae-from-price",
-      "sourceId": "ae-mg5-page",
-      "url": "https://www.mg-uae.com/models/mg-5/",
+      "id": "ev-mg5mx-promo-page",
+      "sourceId": "mx-mg5-promo-nov-2026",
+      "url": "https://www.mgmotor.com.mx/promociones/mg5-precio-especial-noviembre-2026",
       "kind": "direct_page",
-      "checkedAt": "2026-11-08T19:18:00+08:00",
-      "locator": "车型页首屏价格横幅（车型名下方 FROM 价格）",
+      "checkedAt": "2026-11-29T19:06:00+08:00",
+      "locator": "促销页正文与「Legales」段",
       "scope": {
-        "marketCode": "AE",
-        "vehicleId": "mg5-ae",
-        "priceBasis": "官网起售价（未标注含税口径与对应版本）"
+        "marketCode": "MX",
+        "vehicleId": "mg5-mx",
+        "modelYear": "2027",
+        "variant": "MG5 MCE 2027 1.5L COM EXCITE MT"
       },
-      "excerptHash": "cf5518b70a39e895deb9be825f3940686f173264c4a85638eb8df51f51e3ecf9"
+      "excerptHash": "960d26fd575253c58d80d583135e80383f06c1ceae149af387cfe454a4c70002"
     },
     {
-      "id": "ev-sa-yaris-alj-nov-2026",
+      "id": "ev-arrizo6-promo-ended",
+      "sourceId": "kz-chery-promo-218",
+      "url": "https://chery.kz/ru/promo/218/",
+      "kind": "direct_page",
+      "checkedAt": "2026-11-29T19:08:00+08:00",
+      "locator": "活动页标题区状态标签「Акция завершена」与正文",
+      "scope": {
+        "marketCode": "KZ",
+        "vehicleId": "chery-arrizo-6-kz",
+        "variant": "Arrizo 6 全系"
+      },
+      "excerptHash": "08eba4189afed76f68cb305fd42990d8b9ac390168f4b5a90668af9c98a21fef"
+    },
+    {
+      "id": "ev-kz-black-chery-fest",
+      "sourceId": "kz-chery-promo-222",
+      "url": "https://chery.kz/ru/promo/222/",
+      "kind": "direct_page",
+      "checkedAt": "2026-11-29T19:09:00+08:00",
+      "locator": "活动页正文与「Доступные автомобили по акции」清单（11 月 11 日发布）",
+      "scope": {
+        "marketCode": "KZ",
+        "vehicleId": "chery-arrizo-6-kz",
+        "variant": "活动参与车型清单（不含 Arrizo 6）"
+      },
+      "excerptHash": "0d949621db87aaca77ec1d32d547d94069f16b0831c1064969fba3f2af7f364b"
+    },
+    {
+      "id": "ev-mg5sa-price-ar",
+      "sourceId": "sa-mg5-model",
+      "url": "https://www.mg-sa.com/ar/models/mg-5/",
+      "kind": "direct_page",
+      "checkedAt": "2026-11-29T19:12:00+08:00",
+      "locator": "车型页首屏车型名下的起售价行",
+      "scope": {
+        "marketCode": "SA",
+        "vehicleId": "mg5-sa",
+        "priceBasis": "官网起售价（FROM），未标注年款与含税口径"
+      },
+      "excerptHash": "f5b784fbd0b4fc512b3d8ece56f6ade677861728136a52fa4307333fde764ef8"
+    },
+    {
+      "id": "ev-mg5sa-price-en",
+      "sourceId": "sa-mg5-model-en",
+      "url": "https://www.mg-sa.com/models/mg-5/",
+      "kind": "direct_page",
+      "checkedAt": "2026-11-29T19:12:00+08:00",
+      "locator": "英文版车型页首屏起售价行，用于交叉核对",
+      "scope": {
+        "marketCode": "SA",
+        "vehicleId": "mg5-sa",
+        "priceBasis": "官网起售价（FROM）"
+      },
+      "excerptHash": "dcdad7a6ba2772bb350f1eda2ad8232b5412eca14db681358d97e3b7a157440e"
+    },
+    {
+      "id": "ev-yaris-sa-monthly",
       "sourceId": "sa-toyota-yaris-finance",
       "url": "https://www.aljfinance.com/en/offers/yarisoffer",
       "kind": "direct_page",
-      "checkedAt": "2026-11-08T19:21:00+08:00",
-      "locator": "Offer 页面「Enjoy these financing benefits」清单与 Offer Includes 车型月供列表（Y / Y LIMITED / Y PLUS）",
+      "checkedAt": "2026-11-29T19:13:00+08:00",
+      "locator": "Toyota Offer 页「Offer Includes」三张 Yaris Sedan 2026 卡片与页面顶部权益列表",
       "scope": {
         "marketCode": "SA",
         "vehicleId": "toyota-yaris-sa",
         "modelYear": "2026",
-        "variant": "Yaris SD Y 1.3 CVT",
-        "priceBasis": "融资月供起价，60 期"
+        "variant": "Y / Y LIMITED / Y PLUS 1.3 CVT",
+        "priceBasis": "月供报价，60 期，未公布 APR 与保险成本"
       },
-      "excerptHash": "b5c64450995af1532094b4470beab764e72e13b186255abda20098f7db7db1ff"
+      "excerptHash": "7cd0faf4015d245de7e41a3258177f99bf69ed88fe59292a6b9a5d7a36f7fe65"
+    },
+    {
+      "id": "ev-kia-k3-nov-vigencia",
+      "sourceId": "mx-kia-k3-promo-oct",
+      "url": "https://www.kia.com/mx/shopping-tools/promociones-new/promocion-k3-sedan-hatchback-msi.html",
+      "kind": "direct_page",
+      "checkedAt": "2026-11-29T19:04:00+08:00",
+      "locator": "促销页正文与脚注 (1)；页面仍未切换到 12 月档",
+      "scope": {
+        "marketCode": "MX",
+        "vehicleId": "kia-k3-mx",
+        "modelYear": "2027",
+        "variant": "K3 Sedán 2027（L TM 除外）/ K3 Hatchback 2027"
+      },
+      "excerptHash": "c4419cfa3f2a132e6a72097c1b212dd0049c164bbee369346bed75b3437372eb"
+    },
+    {
+      "id": "ev-mg-sa-yearend-offer",
+      "sourceId": "sa-mg-offers-yearend-2026",
+      "url": "https://www.mg-sa.com/ar/offers/new-cars/offer-2026",
+      "kind": "direct_page",
+      "checkedAt": "2026-11-29T19:12:30+08:00",
+      "locator": "年终方案页「تفاصيل العرض」列表与「الشروط والأحكام」",
+      "scope": {
+        "marketCode": "SA",
+        "vehicleId": "mg5-sa",
+        "variant": "2026 款部分车型（未列具体车型）"
+      },
+      "excerptHash": "095d200fabd9dbe3a4e30952377d2d64a69bcd4c1e67d94d5a24bc786359ac73"
     }
   ]
 }
