@@ -1,64 +1,33 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Marketing Buddy C级 Sedan 市场与竞品情报工作台">
-  <title>Marketing Buddy · C级 Sedan</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+SC:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="radar.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#f8fbff">
+<title>Marketing Buddy · 全球市场情报</title>
+<link rel="icon" href="assets/buddy.webp">
+<link rel="stylesheet" href="radar.css"><link rel="stylesheet" href="country-map.css"><link rel="stylesheet" href="orbit.css">
 </head>
 <body>
-  <div class="site-shell">
-    <aside class="sidebar">
-      <a class="brand" href="#/overview" aria-label="Marketing Buddy 首页">
-        <span class="brand-avatar"><img src="assets/marketing-buddy-golden-retriever.png" alt="Marketing Buddy 金毛标志"></span>
-        <span><strong>Marketing Buddy</strong><small>C级 Sedan · V2</small></span>
-      </a>
+<header class="mast"><div class="wrap">
+<a class="brand" href="#/overview"><img src="assets/buddy.webp" alt="">Marketing Buddy</a>
+<nav aria-label="主导航">
+<a data-nav="overview" href="#/overview">情报总览</a>
+<a data-nav="market" href="#/market/MX">国家市场</a>
+<a data-nav="compare" href="#/compare/MX">竞品对比</a>
+<a data-nav="radar" href="#/radar">出口风险雷达</a>
+<a href="reports/sunny-benchmark-mx.html" data-report>SUNNY 专项 <span>↗</span></a>
+</nav>
+<div class="navtools">
+<button id="search" title="搜索国家与车型" aria-label="搜索国家与车型"></button>
+<button id="quality" title="查看情报质量与核验标准"></button>
+</div></div></header>
+<main id="app" tabindex="-1"></main>
+<footer id="foot" class="wrap"><span>Marketing Buddy <i> / </i> C-Class Sedan</span><button data-quality>核验标准与来源说明 ↗</button></footer>
+<button id="up" hidden aria-label="回到顶部"></button><dialog id="panel"></dialog>
+<script src="data/public.bundle.js"></script><script src="data/radar.bundle.js"></script>
+<script src="assets/radar-land.js"></script><script src="assets/country-shapes.js"></script>
+<script src="orbit-atlas.js"></script><script src="model.js"></script><script src="assets/orbit-texture.js"></script><script src="globe.js"></script><script src="orbit-ui.js"></script>
+</body></html>
 
-      <div class="nav-label">市场情报工作台</div>
-      <nav aria-label="主要导航">
-        <a class="nav-item" data-route="overview" href="#/overview"><span>⌂</span><strong>情报总览</strong><small>重要新闻</small></a>
-        <a class="nav-item" data-route="markets" href="#/market/MX"><span>◎</span><strong>国家市场</strong><small>竞品详情</small></a>
-        <a class="nav-item" data-route="radar" href="#/radar"><span>◉</span><strong>出口风险雷达</strong><small>八国航线 · 运输 · 政策</small></a>
-        <a class="nav-item" href="reports/sunny-benchmark-mx.html"><span>◆</span><strong>SUNNY 专项对标</strong><small>B 级 Sedan vs Versa</small></a>
-      </nav>
 
-      <div class="sidebar-foot">
-        <span class="version-dot"></span>
-        <div><strong>市场情报 + 出口雷达</strong><small>四国竞品 · 八国物流</small></div>
-      </div>
-    </aside>
-
-    <button id="drawerBackdrop" class="drawer-backdrop" aria-label="关闭导航"></button>
-
-    <div class="workspace">
-      <header class="topbar">
-        <button id="mobileMenu" class="icon-button menu-button" aria-label="打开导航">☰</button>
-        <div id="breadcrumb" class="breadcrumb">Marketing Buddy / C级 Sedan</div>
-        <button id="helpButton" class="help-button"><span>?</span> 关于本站</button>
-      </header>
-      <main id="app" class="app" aria-live="polite"></main>
-      <footer class="page-footer"><span>Marketing Buddy</span><p>C级 Sedan 市场与竞品情报 · 四国市场情报</p></footer>
-    </div>
-  </div>
-
-  <dialog id="helpDialog" class="help-dialog">
-    <button id="closeHelp" class="dialog-close" aria-label="关闭">×</button>
-    <span class="dialog-kicker">ABOUT THIS REPORT</span>
-    <h2>关于 Marketing Buddy</h2>
-    <p>本站汇总四国 C级 Sedan 市场与竞品情报。已核验内容附原始来源；公开价格、优惠和船期会变化，请按链接复查。待复核内容仅作为研究线索。</p>
-    <ul><li>不展示内部目标车型名称</li><li>不使用未经核验的销量和排名</li><li>每条正式信息保留可点击来源</li></ul>
-  </dialog>
-
-  <script src="data/public.bundle.js"></script>
-  <script src="assets/radar-land.js"></script>
-  <script src="data/radar.bundle.js"></script>
-  <script src="radar.js"></script>
-  <script src="app.js"></script>
-</body>
-</html>
 
